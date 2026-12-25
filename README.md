@@ -146,6 +146,6 @@ positions in the IT sector.
 
 <div align="center">
 
-⭐ Always learning, always building.
+⭐ Always learning, always building, always improving.
 
 </div>
