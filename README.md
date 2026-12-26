@@ -76,15 +76,33 @@ solutions through personal projects.
 
 ### 🍄 La Casa dei Tartufi
 
-Android application developed for my father to simplify
-his daily truffle hunting activities.
+A personal Android application developed for my father
+to simplify his daily truffle hunting activities,
+with a dedicated interactive web demo.
+
+#### Features
 
 - Daily harvest tracking
 - Historical records
-- Statistics and data visualization
+- Statistics and data analysis
 - Truffle hunting dog management
+- Responsive web interface
 
-**Technologies:** HTML, CSS, JavaScript, Android Studio
+#### Technologies
+
+[![Technologies](https://skillicons.dev/icons?i=html,css,js,androidstudio)](https://skillicons.dev)
+
+<p>
+<a href="https://simone-tedesco87.github.io/diario-tartufi/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-00875A?style=for-the-badge&logo=googlechrome&logoColor=white">
+</a>
+<a href="https://github.com/Simone-Tedesco87/diario-tartufi">
+<img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+</p>
+
+---
+
 
 ### 🚗 Fleet Manager
 
