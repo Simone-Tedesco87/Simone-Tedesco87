@@ -1,169 +1,65 @@
-<div align="center">
-
-<img width="2172" height="724" alt="Header GitHub futuristico con monogramma ST" src="https://github.com/user-attachments/assets/7e64c046-9d1a-4d3a-83a2-9fc8e35d332d" />
-
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1200&color=00D9FF&center=true&vCenter=true&width=650&lines=Aspiring+IT+Support+Specialist;Junior+Software+Developer;Networking+%26+Systems+Enthusiast;Building+real-world+digital+solutions;Always+learning+new+technologies)](https://github.com/Simone-Tedesco87)
-
-📍 Basilicata, Italy 🇮🇹
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/simonetedesco2000)
-
-![Open to Work](https://img.shields.io/badge/Open_to_Work-00C853?style=for-the-badge)
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-I'm a Computer Science student at Università Telematica Pegaso,
-with all exams completed and my final project approved,
-currently awaiting graduation.
-
-I'm passionate about technology, software development,
-IT infrastructure and artificial intelligence.
-
-I enjoy turning everyday problems into practical digital
-solutions through personal projects.
-
-- 🎓 Computer Science for Digital Businesses
-- 💻 Interested in IT Support and Software Development
-- 🌐 Exploring networking and system administration
-- 🤖 Interested in AI-assisted development
-- 📚 Currently learning through Cisco Networking Academy
-- 🚀 Looking for my first professional opportunity in IT
-- ⚽ Football player and technology enthusiast
-
----
-
-## 🛠️ Languages & Technologies
-
-<div align="center">
-
-[![My Skills](https://skillicons.dev/icons?i=python,java,js,html,css,mysql)](https://skillicons.dev)
-
-</div>
-
----
-
-## ⚙️ Tools & Development Environments
-
-<div align="center">
-
-[![My Tools](https://skillicons.dev/icons?i=vscode,androidstudio,github,windows)](https://skillicons.dev)
-
-</div>
-
----
-
-## 📚 Currently Learning
-
-<div align="center">
-
-[![Learning](https://skillicons.dev/icons?i=linux,git,docker,react)](https://skillicons.dev)
-
-</div>
-
-- Computer Hardware
-- Operating Systems
-- Computer Networking
-- IT Support & Troubleshooting
-
----
-
-## 🚀 Featured Projects
-
-### 🍄 La Casa dei Tartufi
-
-A personal Android application developed for my father
-to simplify his daily truffle hunting activities,
-with a dedicated interactive web demo.
-
-#### Features
-
-- Daily harvest tracking
-- Historical records
-- Statistics and data analysis
-- Truffle hunting dog management
-- Responsive web interface
-
-#### Technologies
-
-[![Technologies](https://skillicons.dev/icons?i=html,css,js,androidstudio)](https://skillicons.dev)
-
-<p>
-<a href="https://simone-tedesco87.github.io/diario-tartufi/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-00875A?style=for-the-badge&logo=googlechrome&logoColor=white">
+<a href="https://simone-tedesco87.github.io/">
+  <img src="./banner-ST.png" width="100%" alt="Simone Tedesco — IT Support &amp; Software Development | Visit my portfolio">
 </a>
-<a href="https://github.com/Simone-Tedesco87/diario-tartufi">
-<img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white">
-</a>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=500&amp;size=18&amp;duration=2400&amp;pause=1600&amp;color=219C8C&amp;center=true&amp;vCenter=true&amp;width=400&amp;height=38&amp;lines=%3E+IT+support+%26+troubleshooting;%3E+Software+development;%3E+Networking+%26+systems" alt="IT support, software development and networking">
 </p>
 
----
+<p align="center">
+  <a href="https://simone-tedesco87.github.io/"><img src="https://img.shields.io/badge/Portfolio-125B58?style=for-the-badge" alt="Visit my portfolio"></a>
+  <a href="https://simone-tedesco87.github.io/assets/cv-simone-tedesco.pdf"><img src="https://img.shields.io/badge/CV%20%28PDF%29-283638?style=for-the-badge" alt="Open my CV (PDF)"></a>
+  <a href="https://www.linkedin.com/in/simonetedesco2000/"><img src="https://img.shields.io/badge/LinkedIn-A53F36?style=for-the-badge" alt="Connect on LinkedIn"></a>
+</p>
 
+## About me
 
-### 🚗 Fleet Manager
+I'm Simone, a final-year Computer Science student based in Basilicata, Italy. During my year of civil service at a local museum, I helped visitors use VR headsets and interactive exhibits. I enjoy figuring out what gets in someone's way and making technology easier for them to use.
 
-Web application designed to simplify vehicle management
-through an intuitive user interface.
+I'm open to **junior roles, internships and apprenticeships** in IT support or software development. I prefer remote work and am also open to opportunities in and around Basilicata.
 
-- Vehicle registration
-- CRUD operations
-- Dynamic license plate search
-- Local data storage
+## Selected projects
 
-**Technologies:** HTML, CSS, JavaScript
+### La casa dei tartufi
 
-### 📊 AI Data Centers – Research Project
+I built an Android app for my father to track his truffle hunts. He can record each outing, which dogs joined him and how much he collected. In the web demo, you can add an outing and see how it changes the totals and averages. The demo uses sample data.
 
-Academic research project focused on public perception
-of artificial intelligence data centers in Italy.
+[Try the demo](https://simone-tedesco87.github.io/diario-tartufi/) · [View the demo source](https://github.com/Simone-Tedesco87/diario-tartufi)
 
-- Data collection and cleaning
-- Statistical analysis
-- Data visualization
-- Environmental and economic impact assessment
+### Personal portfolio
 
-**Technologies:** Microsoft Excel, Statistical Analysis
+I built my portfolio in Italian and English using HTML, CSS and JavaScript. My love of cinema inspired the city skyline, which switches between day and night based on local time. Visitors can also change the theme manually and explore my education and projects through an interactive timeline.
 
----
+[Visit the portfolio](https://simone-tedesco87.github.io/) · [View the source](https://github.com/Simone-Tedesco87/Simone-Tedesco87.github.io)
 
-## 🎓 Education
+### AI data centres in Italy
 
-**Università Telematica Pegaso**
+How do people feel about a data centre when they imagine one near their home? For my university project, I collected survey responses with Google Forms, cleaned and coded the data in Excel, and compared responses across groups.
 
-Bachelor's Degree in Computer Science for Digital Businesses
+[Read about the research method](https://simone-tedesco87.github.io/#projects)
 
-📅 2024 – 2027 | Expected graduation: 2027
+## Skills and tools
 
-**Università degli Studi della Basilicata**
+**Programming, web and databases**
 
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css,mysql" alt="Python, Java, JavaScript, HTML, CSS and MySQL">
+
+**Development tools and operating systems**
+
+<img src="https://skillicons.dev/icons?i=vscode,androidstudio,git,github,windows" alt="VS Code, Android Studio, Git, GitHub and Windows">
+
+**Currently exploring**
+
+<img src="https://skillicons.dev/icons?i=linux,docker,react" alt="Linux, Docker and React">
+
+I'm also studying computer hardware, networking and troubleshooting.
+
+## Education
+
+**Università Telematica Pegaso** · 2024–2027  
+BSc in Computer Science for Digital Businesses, expected in 2027. All exams completed and final project approved.
+
+**Università degli Studi della Basilicata** · 2019–2024  
 Computer Science studies
 
-📅 2019 – 2024
-
----
-
-## 🌍 Languages
-
-- 🇮🇹 Italian — Native
-- 🇬🇧 English — B1
-
----
-
-## 🤝 Let's Connect
-
-I'm open to internships, apprenticeships and junior
-positions in the IT sector.
-
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/simonetedesco2000)
-
----
-
-<div align="center">
-
-⭐ Always learning, always building, always improving.
-
-</div>
+**Languages** · Italian (native) · English (B1)
